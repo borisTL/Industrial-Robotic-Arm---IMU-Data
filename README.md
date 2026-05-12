@@ -1,4 +1,4 @@
-# Industrial Robotic Arm - IMU Data Analysis
+# Industrial Robotic Arm 
 
 ## Project Overview
 
